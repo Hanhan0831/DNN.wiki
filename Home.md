@@ -54,7 +54,7 @@ The ability to choose between GPT3.5 or 4.0 allows users to customize their expe
 The website includes testimonials from satisfied users who have used the tool to improve their academic writing skills.
 
 
-## III. How to Use Hope AI
+# III. How to Use Hope AI
 
 ### A. Getting Started
 
@@ -131,7 +131,7 @@ The website includes testimonials from satisfied users who have used the tool to
 2. Sarah, a freelance writer, used Hope AI to streamline her writing process and save time on research and editing.
 3. Mark, a business owner, used Hope AI to generate professional emails and proposals, saving him time and improving his communication skills.
 4. These are just a few examples of how Hope AI can help you achieve your writing goals and improve your overall productivity and effectiveness.
-## V. Features and Capabilities
+# V. Features and Capabilities
 
 A. Writing Support
 
@@ -175,7 +175,7 @@ F. Examples and Screenshots
 
 3. These are just a few examples of how Hope AI can help you achieve your writing goals and improve your overall productivity and effectiveness.
 
-## VI. Subscription Plans
+# VI. Subscription Plans
 
 A. Basic Plan
 
